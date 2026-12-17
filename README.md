@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23968496.svg)](https://doi.org/10.5281/zenodo.23968496)
 [![Lint](https://github.com/jrnold/acsdb/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/jrnold/acsdb/actions/workflows/lint.yml)
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![Data: CC0 1.0](https://img.shields.io/badge/data-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+**Status: stable.** Data complete; corrections welcome.
 
 Source files for the Ardennes Campaign Simulation Data Base (ACSDB), a daily unit-level database of the
 1944 Ardennes Campaign (Battle of the Bulge). It was delivered to the US Army Concepts Analysis Agency
@@ -54,3 +56,7 @@ The database, its SQLite copy and the documentation are archived on Zenodo:
 The Dupuy Institute lists the [ACSDB](https://dupuyinstitute.org/products/other-databases/acsdb/) as owned
 by the US Army Concepts Analysis Agency and in the public domain. Derived data, namely the SQLite copy
 and the OCR text layers, is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+## License
+
+The source documents are US government works in the public domain. The derived files, namely the SQLite copy and the OCR text layers, are dedicated under [CC0 1.0](LICENSE).
