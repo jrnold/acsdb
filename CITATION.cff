@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+title: "ACSDB: the Ardennes Campaign Simulation Data Base"
+type: dataset
+authors:
+  - family-names: Arnold
+    given-names: Jeffrey B.
+doi: 10.5281/zenodo.23968496
+repository-code: https://github.com/jrnold/acsdb
+license: CC0-1.0
+keywords:
+  - Battle of the Bulge
+  - Ardennes
+  - military history
+  - wargaming
+  - operations research
+abstract: >-
+  Source files for the Ardennes Campaign Simulation Data Base (ACSDB), a daily unit-level database of
+  the 1944 Ardennes Campaign (Battle of the Bulge), with a SQLite copy of the database and the
+  documentation. It was delivered to the US Army Concepts Analysis Agency in 1989 under contract
+  MDA903-87-C-0787.
+references:
+  - type: report
+    title: "Ardennes Campaign Simulation Data Base (ACSDB)"
+    authors:
+      - name: U.S. Army Concepts Analysis Agency
+    number: DTIC ADM001245
+    year: 2000
